@@ -31,7 +31,7 @@ public class GeneralSettleUpStrategy implements SettleUpStrategy {
             double currentBalance = netBalances.get(currentUser);
 
             Transaction transaction = new Transaction();
-            if(netBalances.get(currentUser) < 0) {
+            if(currentBalance < 0) {
                 transaction.setPayer(currentUser);
                 transaction.setPayee(nextUser);
                 transaction.setAmount(-currentBalance);
